@@ -9,13 +9,15 @@
     "newArchEnabled": true,
     "scheme": "pushlab",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.harensharma.pushlab"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "src/assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      }
+      },
+      "package": "com.harensharma.pushlab"
     },
     "web": {
       "favicon": "src/assets/images/favicon.png"
