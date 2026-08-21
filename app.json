@@ -17,7 +17,8 @@
         "foregroundImage": "src/assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.harensharma.pushlab"
+      "package": "com.harensharma.pushlab",
+      "googleServicesFile": "./google-services.json"
     },
     "web": {
       "favicon": "src/assets/images/favicon.png"
@@ -34,7 +35,14 @@
       "expo-font",
       "expo-image",
       "expo-status-bar",
-      "expo-web-browser"
-    ]
+      "expo-web-browser",
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f53f071c-843d-4422-b01d-32ef7556852b"
+      }
+    },
+    "owner": "harensharma"
   }
 }

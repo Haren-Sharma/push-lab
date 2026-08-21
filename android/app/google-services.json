@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "943503251082",
+    "project_id": "push-lab-b182b",
+    "storage_bucket": "push-lab-b182b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:943503251082:android:8b3875b436685408b0bf73",
+        "android_client_info": {
+          "package_name": "com.harensharma.pushlab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyFaqVzOtusH2uuIPvYScVGwBDiuYeejE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

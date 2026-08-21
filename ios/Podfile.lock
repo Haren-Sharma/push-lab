@@ -1,4 +1,6 @@
 PODS:
+  - EXApplication (57.0.2):
+    - ExpoModulesCore
   - EXConstants (57.0.12):
     - ExpoModulesCore
   - Expo (57.0.14):
@@ -30,6 +32,8 @@ PODS:
   - ExpoAsset (57.0.12):
     - ExpoModulesCore
   - ExpoBlur (57.0.2):
+    - ExpoModulesCore
+  - ExpoDevice (57.0.1):
     - ExpoModulesCore
   - ExpoDomWebView (57.0.1):
     - ExpoModulesCore
@@ -82,6 +86,8 @@ PODS:
     - ExpoModulesJSI
     - ExpoModulesWorklets
     - RNWorklets
+  - ExpoNotifications (57.0.12):
+    - ExpoModulesCore
   - ExpoSplashScreen (57.0.7):
     - ExpoModulesCore
   - ExpoSymbols (57.0.2):
@@ -2223,10 +2229,12 @@ PODS:
   - Yoga (0.0.0)
 
 DEPENDENCIES:
+  - EXApplication (from `../node_modules/expo-application/ios`)
   - EXConstants (from `../node_modules/expo-constants/ios`)
   - Expo (from `../node_modules/expo`)
   - ExpoAsset (from `../node_modules/expo-asset/ios`)
   - ExpoBlur (from `../node_modules/expo-blur/ios`)
+  - ExpoDevice (from `../node_modules/expo-device/ios`)
   - "ExpoDomWebView (from `../node_modules/@expo/dom-webview/ios`)"
   - ExpoFileSystem (from `../node_modules/expo-file-system/ios/ExpoFileSystem.podspec`)
   - ExpoFont (from `../node_modules/expo-font/ios/ExpoFont.podspec`)
@@ -2239,6 +2247,7 @@ DEPENDENCIES:
   - ExpoModulesJSI (from `../node_modules/expo-modules-jsi/apple`)
   - ExpoModulesWorklets (from `../node_modules/expo-modules-core/ExpoModulesWorklets.podspec`)
   - ExpoModulesWorkletsAdapter (from `../node_modules/expo-modules-core`)
+  - ExpoNotifications (from `../node_modules/expo-notifications/ios`)
   - ExpoSplashScreen (from `../node_modules/expo-splash-screen/ios`)
   - ExpoSymbols (from `../node_modules/expo-symbols/ios`)
   - ExpoWebBrowser (from `../node_modules/expo-web-browser/ios`)
@@ -2325,6 +2334,8 @@ DEPENDENCIES:
   - Yoga (from `../node_modules/react-native/ReactCommon/yoga`)
 
 EXTERNAL SOURCES:
+  EXApplication:
+    :path: "../node_modules/expo-application/ios"
   EXConstants:
     :path: "../node_modules/expo-constants/ios"
   Expo:
@@ -2333,6 +2344,8 @@ EXTERNAL SOURCES:
     :path: "../node_modules/expo-asset/ios"
   ExpoBlur:
     :path: "../node_modules/expo-blur/ios"
+  ExpoDevice:
+    :path: "../node_modules/expo-device/ios"
   ExpoDomWebView:
     :path: "../node_modules/@expo/dom-webview/ios"
   ExpoFileSystem:
@@ -2357,6 +2370,8 @@ EXTERNAL SOURCES:
     :podspec: "../node_modules/expo-modules-core/ExpoModulesWorklets.podspec"
   ExpoModulesWorkletsAdapter:
     :path: "../node_modules/expo-modules-core"
+  ExpoNotifications:
+    :path: "../node_modules/expo-notifications/ios"
   ExpoSplashScreen:
     :path: "../node_modules/expo-splash-screen/ios"
   ExpoSymbols:
@@ -2526,10 +2541,12 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native/ReactCommon/yoga"
 
 SPEC CHECKSUMS:
+  EXApplication: f62b1a7f8a6efe1d43f38bfbe98cf4acea9b9421
   EXConstants: 5633deb9d049de0e7312b682f73d0a929fb0c793
   Expo: 1e49d30c267df5cc3d8fe1b9127a8c5f0261ba50
   ExpoAsset: ce2b87849bbe7ec8b88fbf543cb23d2eda16bafb
   ExpoBlur: 0f2c616d5422a2b1a31e622d2add98784eed1ceb
+  ExpoDevice: 5e5d4ece11404a66faa072ff6092f8f08efaface
   ExpoDomWebView: fa9c72fe29dd4649197a7ecb07ddd870d55c4eda
   ExpoFileSystem: 191afda4706089fd14caf9053608b725d8e1fc2f
   ExpoFont: 17668fb7b4e06edf35e015183eb7bc09d83be637
@@ -2542,6 +2559,7 @@ SPEC CHECKSUMS:
   ExpoModulesJSI: 6cb6d299ace493e7dd20ba94c99e8c4799b07afd
   ExpoModulesWorklets: 0b413c44a848159e224a148dd648b091352d8d9e
   ExpoModulesWorkletsAdapter: a92ba2ed986ed9311dd592be0fb2e164fd111e35
+  ExpoNotifications: c7988b48d9ea9f5ef3110eebba8db88f11d4aba7
   ExpoSplashScreen: 071868f4e8a7c21efceea5a23c5b591fe79efa2f
   ExpoSymbols: 546737c564b51716b0d6d6db867e1191a9b6943f
   ExpoWebBrowser: f93f4989f6c2a34cfaba5461ea3572c191947e0f
